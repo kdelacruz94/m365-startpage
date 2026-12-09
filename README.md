@@ -100,7 +100,7 @@ work laptop, both are likely your employer's call, so homepage or a pinned tab
 is the realistic option there.
 
 **Offline regression checks:** with Node.js installed, run
-`node --test tests/auth-render-state.test.cjs tests/calendar-pagination.test.cjs`. These execute the app with
+`node --test`. These execute the app with
 synthetic DOM, authentication and calendar responses; no account or network
 access is needed.
 
