@@ -65,8 +65,8 @@ approval. Send them this README.
 widget, separately provision `calendar_config.json`, `calendar_login.py`, and
 `calendar_next.py` in `%USERPROFILE%\.config\yasb\scripts\`. These machine-local
 files are not supplied by cloning `m365-startpage` or installing
-`terminal-config`. See the authoritative
-[Windows desktop bar setup documentation](https://github.com/kdelacruz94/terminal-config/blob/main/yasb/README.md)
+`dotfiles`. See the authoritative
+[Windows desktop bar setup documentation](https://github.com/kdelacruz94/dotfiles/blob/main/yasb/README.md)
 for the deployment boundary. Keep credentials, token caches, meeting data and
 unsanitized machine-local scripts out of this repository.
 
